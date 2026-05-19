@@ -1,0 +1,15 @@
+node_modules/
+build/
+.dart_tool/
+dist/
+dist-electron/
+release/
+*.so
+*.apk
+*.exe
+app/build/
+desktop/node_modules/
+desktop/dist/
+desktop/dist-electron/
+desktop/release/
+app/.dart_tool/
